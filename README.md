@@ -1,5 +1,5 @@
 
-<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/73906241-8eda-4273-b04e-83fadff9f4f3" />
+<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/cf505860-23d6-40ae-844c-c7015ace48dc" />" />
 
 # Hey 👋, Wasif Asad Alvi here..
 
